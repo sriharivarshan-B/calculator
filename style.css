@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center;
+       font-family: "Segoe UI", Arial, sans-serif; color: #fff;
+       background: radial-gradient(circle at 20% 15%, #7c3aed 0, transparent 45%),
+                   radial-gradient(circle at 85% 85%, #06b6d4 0, transparent 45%), #0b1020; }
+.calculator { width: min(360px, 94vw); padding: 24px; border-radius: 34px;
+              background: linear-gradient(160deg, #2b3152, #141829);
+              border: 1px solid rgba(255,255,255,.14);
+              box-shadow: 0 30px 60px rgba(0,0,0,.55), inset 0 2px 2px rgba(255,255,255,.15), inset 0 -6px 12px rgba(0,0,0,.4); }
+.top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+h1 { margin: 0; font-size: 16px; letter-spacing: 3px; text-transform: uppercase; color: #a5b4fc; }
+.solar { width: 84px; height: 22px; border-radius: 5px; border: 2px solid #0b0d17;
+         background: repeating-linear-gradient(90deg, #3b2f4f 0 19px, #0b0d17 19px 21px); }
+.screen { background: linear-gradient(#0b1220, #111c33); border-radius: 18px; padding: 16px; text-align: right; margin-bottom: 20px;
+          overflow-wrap: anywhere; box-shadow: inset 0 4px 14px rgba(0,0,0,.7), 0 1px 0 rgba(255,255,255,.12); }
+#history { min-height: 22px; font-size: 16px; color: #7c8db5; }
+#display { font-size: 42px; min-height: 56px; font-weight: 300; color: #67e8f9; text-shadow: 0 0 14px rgba(103,232,249,.6); }
+.keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+button { border: 0; border-radius: 18px; height: 62px; font: 600 22px "Segoe UI", Arial, sans-serif; color: #fff; cursor: pointer;
+         background: linear-gradient(#444c74, #333a5c);
+         box-shadow: 0 6px 0 #1c2038, 0 10px 14px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.22);
+         transition: transform .08s, box-shadow .08s, filter .15s; }
+button:hover { filter: brightness(1.18); }
+button:active { transform: translateY(5px); box-shadow: 0 1px 0 #1c2038, inset 0 1px 0 rgba(255,255,255,.22); }
+button:focus-visible { outline: 3px solid #67e8f9; }
+.op { background: linear-gradient(#8b5cf6, #6d28d9); }
+.clear { background: linear-gradient(#fb7185, #e11d48); }
+.equals { background: linear-gradient(#22d3ee, #0891b2); }
+.wide, .zero { grid-column: span 2; }
+footer { margin-top: 24px; font-size: 14px; letter-spacing: 1px; color: #c7d2fe; }
